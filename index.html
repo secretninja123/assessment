@@ -377,9 +377,9 @@
     const visibleTests=admin?data.tests:data.tests.filter(t=>t.published);const totalQ=visibleTests.reduce((n,t)=>n+t.questions.length,0);const visibleSubmissionCount=admin?data.submissions.length:data.submissions.filter(s=>s.studentUid===currentUser.uid).length;
     app.innerHTML=`
       <section class="hero">
-        <div class="eyebrow">Build · Deliver · Review</div>
-        <h1>Thoughtful testing,<br>without the busywork.</h1>
-        <p>Create timed assessments, write math questions with LaTeX, collect responses, and review results from one clean workspace.</p>
+        <div class="eyebrow">Matrix Math Club Official Portal</div>
+        <h1>Welcome to Testforge, Matrix's official testing portal.</h1>
+        <p>Please complete tests by the due date specified.</p>
         <div class="hero-actions">${admin?'<button class="btn btn-light" data-action="go-admin">＋ Create an assessment</button><button class="btn btn-dark-outline" data-action="go-submissions">View submissions&nbsp; →</button>':''}</div>
       </section>
       <section class="stats">
