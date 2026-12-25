@@ -327,7 +327,7 @@
   function renderAuth(){
     updateAccountArea();
     const configured=ADMIN_INVITE_CODE_SHA256 && ADMIN_INVITE_CODE_SHA256!=='REPLACE_WITH_SHA256_HASH';
-    app.innerHTML=`<div class="auth-wrap"><section class="auth-card"><div class="eyebrow" style="color:#71809b">TESTFORGE ACCOUNT</div><h1>${authMode==='login'?'Welcome back':authMode==='student-register'?'Create a student account':'Create an administrator account'}</h1><p class="muted small">Accounts are stored in Cloud Firestore. Firebase Authentication is not used. Public account records include profile details and salted password hashes.</p>
+    app.innerHTML=`<div class="auth-wrap"><section class="auth-card"><div class="eyebrow" style="color:#71809b">TESTFORGE ACCOUNT</div><h1>${authMode==='login'?'Welcome back':authMode==='student-register'?'Create a student account':'Create an administrator account'}</h1><p class="muted small">Create an account if you are new, or sign in with your existing credentials.</p>
       <div class="auth-tabs"><button class="btn ${authMode==='login'?'btn-primary':'btn-outline'}" data-auth-mode="login">Sign in</button><button class="btn ${authMode==='student-register'?'btn-primary':'btn-outline'}" data-auth-mode="student-register">Student account</button><button class="btn ${authMode==='admin-register'?'btn-primary':'btn-outline'}" data-auth-mode="admin-register">Admin account</button></div>
       <form id="authForm">
       ${authMode!=='login'?'<div class="field"><label for="auth-name">Display name</label><input id="auth-name" autocomplete="name" required placeholder="Your name"></div>':''}
