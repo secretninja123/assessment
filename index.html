@@ -338,7 +338,6 @@
       <div id="auth-error" class="notice red" style="display:none"></div>
       ${!db?'<div class="notice red"><strong>Firestore is not connected.</strong> Add your Firebase web configuration in <code>firebase-config.js</code>, create a Firestore database, and publish <code>firestore.rules</code>.</div>':''}
       ${authMode==='admin-register'&&!configured?'<div class="notice">Before admin registration can work, replace <code>ADMIN_INVITE_CODE_SHA256</code> in index.html with the SHA-256 hash of your chosen invitation code. See README.</div>':''}
-      <div class="notice blue"><strong>Security note:</strong> The administrator invitation hash, account records, quiz answer keys, and attempts are publicly readable in this no-Auth design. This is suitable only for demos/practice, not confidential or high-stakes testing. Passwords are never stored in plaintext, but their salted PBKDF2 hashes are visible to anyone who can read the public database.</div>
     </section></div>`;
   }
   function showAuthError(message){const el=document.getElementById('auth-error');if(el){el.textContent=message;el.style.display='block';}else toast(message);}
