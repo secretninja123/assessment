@@ -38,7 +38,7 @@
   <main id="app" class="shell main" aria-live="polite"></main>
   <div id="modal-root"></div>
   <div id="toast" class="toast hidden" role="status"></div>
-  <footer class="shell footer">TestForge · Online Assessment Studio · MathJax-powered question rendering</footer>
+  <footer class="shell footer">Copyright © Matrix Math Club 2027-2028 · Created by Matrix Math Club</footer>
 
 <script>
 (() => {
@@ -420,9 +420,9 @@
     const visibleTests=admin?data.tests:data.tests.filter(t=>t.published&&canStudentAccessTest(t)&&!isTestPastDue(t)&&!studentHasCompletedTest(t.id));const totalQ=visibleTests.reduce((n,t)=>n+t.questions.length,0);const visibleSubmissionCount=admin?data.submissions.length:data.submissions.filter(s=>s.studentUid===currentUser.uid).length;
     app.innerHTML=`
       <section class="hero">
-        <div class="eyebrow">Build · Deliver · Review</div>
-        <h1>Thoughtful testing,<br>without the busywork.</h1>
-        <p>Create timed assessments, write math questions with LaTeX, collect responses, and review results from one clean workspace.</p>
+        <div class="eyebrow">Homework and Tests</div>
+        <h1>Matrix Math Club's<br>official testing portal.</h1>
+        <p>Solve problems in both timed and untimed settings, and couple this with Google Classroom to get the full Matrix experience.</p>
         <div class="hero-actions">${admin?'<button class="btn btn-light" data-action="go-admin">＋ Create an assessment</button><button class="btn btn-dark-outline" data-action="go-submissions">View submissions&nbsp; →</button>':''}</div>
       </section>
       <section class="stats">
